@@ -1,0 +1,5 @@
+{
+  "name": "TerraResilience OS",
+  "description": "AI-powered disaster management platform for Earth observation and flood resilience.",
+  "requestFramePermissions": ["geolocation"]
+}
